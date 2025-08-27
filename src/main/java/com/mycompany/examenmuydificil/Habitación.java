@@ -1,12 +1,13 @@
 package com.mycompany.examenmuydificil;
 
 public class Habitación {
-
+   
     private int numero;
-    private String tipo;
-    private double precio;
-    private String estado;
+    private String tipo;    
+    private double precio;  
+    private String estado;  
 
+   
     public Habitación() {
     }
 
@@ -17,6 +18,7 @@ public class Habitación {
         this.estado = estado;
     }
 
+    
     public int getNumero() {
         return numero;
     }
@@ -49,6 +51,7 @@ public class Habitación {
         this.estado = estado;
     }
 
+    
     public String descripcion() {
         return "Hab #" + numero + " | tipo=" + tipo + " | precio=" + precio + " | estado=" + estado;
     }
